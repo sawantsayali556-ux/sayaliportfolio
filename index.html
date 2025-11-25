@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sayali Sawant - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="code-bg" id="codeBg"></div>
+    
+    <div class="keyboard-container">
+        <div class="keyboard">
+            <!-- Function Keys Row -->
+            <div class="key-row">
+                <div class="key special esc">ESC</div>
+                <div class="key function">F1</div>
+                <div class="key function">F2</div>
+                <div class="key function">F3</div>
+                <div class="key function">F4</div>
+                <div class="key function">F5</div>
+                <div class="key function">F6</div>
+                <div class="key function">F7</div>
+                <div class="key function">F8</div>
+                <div class="key function">F9</div>
+                <div class="key function">F10</div>
+                <div class="key function">F11</div>
+                <div class="key function">F12</div>
+            </div>
+
+            <!-- Number Row -->
+            <div class="key-row">
+                <div class="key">`</div>
+                <div class="key">1</div>
+                <div class="key">2</div>
+                <div class="key">3</div>
+                <div class="key">4</div>
+                <div class="key">5</div>
+                <div class="key">6</div>
+                <div class="key">7</div>
+                <div class="key">8</div>
+                <div class="key">9</div>
+                <div class="key">0</div>
+                <div class="key">-</div>
+                <div class="key">=</div>
+                <div class="key wide special">BACKSPACE</div>
+            </div>
+
+            <!-- Tab Row -->
+            <div class="key-row">
+                <div class="key medium special">TAB</div>
+                <div class="key">Q</div>
+                <div class="key">W</div>
+                <div class="key">E</div>
+                <div class="key">R</div>
+                <div class="key">T</div>
+                <div class="key">Y</div>
+                <div class="key">U</div>
+                <div class="key">I</div>
+                <div class="key">O</div>
+                <div class="key">P</div>
+                <div class="key">[</div>
+                <div class="key">]</div>
+                <div class="key medium">\</div>
+            </div>
+
+            <!-- Caps Lock Row -->
+            <div class="key-row">
+                <div class="key wide special">CAPS</div>
+                <div class="key glow">S</div>
+                <div class="key glow">A</div>
+                <div class="key glow">Y</div>
+                <div class="key glow">A</div>
+                <div class="key glow">L</div>
+                <div class="key glow">I</div>
+                <div class="key">K</div>
+                <div class="key">L</div>
+                <div class="key">;</div>
+                <div class="key">'</div>
+                <div class="key extra-wide special enter">ENTER</div>
+            </div>
+
+            <!-- Shift Row -->
+            <div class="key-row">
+                <div class="key extra-wide special">SHIFT</div>
+                <div class="key">Z</div>
+                <div class="key">X</div>
+                <div class="key">C</div>
+                <div class="key">V</div>
+                <div class="key">B</div>
+                <div class="key">N</div>
+                <div class="key">M</div>
+                <div class="key">,</div>
+                <div class="key">.</div>
+                <div class="key">/</div>
+                <div class="key extra-wide special">SHIFT</div>
+            </div>
+
+            <!-- Bottom Row -->
+            <div class="key-row">
+                <div class="key medium special">CTRL</div>
+                <div class="key medium special">WIN</div>
+                <div class="key medium special">ALT</div>
+                <div class="key spacebar special">SPACE</div>
+                <div class="key medium special">ALT</div>
+                <div class="key medium special">FN</div>
+                <div class="key medium special">CTRL</div>
+            </div>
+        </div>
+
+        <!-- Portfolio Content -->
+        <div class="portfolio-content">
+            <div class="content-section">
+                <h1 class="glitch" data-text="SAYALI SAWANT">SAYALI SAWANT</h1>
+                <p class="subtitle">BCA 3rd Year Student | Full Stack Developer</p>
+                
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h2>About Me</h2>
+                        <p>Passionate computer science student specializing in web development and software engineering. I love creating innovative solutions and learning new technologies.</p>
+                    </div>
+
+                    <div class="info-card">
+                        <h2>Skills</h2>
+                        <div class="skills">
+                            <span class="skill-tag">HTML/CSS</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">Java</span>
+                            <span class="skill-tag">C++</span>
+                            <span class="skill-tag">SQL</span>
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Node.js</span>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <h2>Education</h2>
+                        <p><strong>Bachelor of Computer Applications</strong></p>
+                        <p>Currently in 3rd Year</p>
+                        <p>Focusing on software development, database management, and web technologies</p>
+                    </div>
+
+                    <div class="info-card">
+                        <h2>Contact</h2>
+                        <p>📧 sayali.sawant@email.com</p>
+                        <p>📱 +91 XXXXX XXXXX</p>
+                        <p>🔗 LinkedIn | GitHub | Portfolio</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Courier New', monospace;
+            background: #0a0a0a;
+            color: #fff;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        .code-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: 0;
+            opacity: 0.3;
+        }
+
+        .keyboard-container {
+            position: relative;
+            z-index: 1;
+            padding: 40px 20px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .keyboard {
+            background: linear-gradient(145deg, #1a1a2e, #16213e);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 255, 255, 0.3);
+            margin-bottom: 50px;
+            border: 2px solid #00ffff;
+        }
+
+        .key-row {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 8px;
+            justify-content: center;
+        }
+
+        .key {
+            background: linear-gradient(145deg, #2a2a3e, #1f1f2e);
+            color: #fff;
+            padding: 15px;
+            border-radius: 8px;
+            min-width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 14px;
+            border: 2px solid #333;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+        }
+
+        .key:hover {
+            background: linear-gradient(145deg, #3a3a4e, #2f2f3e);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 255, 255, 0.5);
+            border-color: #00ffff;
+        }
+
+        .key.glow {
+            background: linear-gradient(145deg, #00ffff, #00cccc);
+            color: #000;
+            animation: pulse 2s infinite;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        @keyframes pulse {
+            0%, 100% { box-shadow: 0 0 20px rgba(0, 255, 255, 0.8); }
+            50% { box-shadow: 0 0 40px rgba(0, 255, 255, 1); }
+        }
+
+        .key.special {
+            background: linear-gradient(145deg, #ff00ff, #cc00cc);
+            color: #fff;
+            font-size: 11px;
+        }
+
+        .key.function {
+            background: linear-gradient(145deg, #444, #333);
+            font-size: 11px;
+        }
+
+        .key.esc {
+            background: linear-gradient(145deg, #ff4444, #cc0000);
+        }
+
+        .key.enter {
+            background: linear-gradient(145deg, #00ff00, #00cc00);
+            color: #000;
+        }
+
+        .key.medium {
+            min-width: 70px;
+        }
+
+        .key.wide {
+            min-width: 90px;
+        }
+
+        .key.extra-wide {
+            min-width: 110px;
+        }
+
+        .key.spacebar {
+            min-width: 300px;
+        }
+
+        .portfolio-content {
+            background: rgba(26, 26, 46, 0.95);
+            padding: 50px;
+            border-radius: 20px;
+            border: 2px solid #00ffff;
+            box-shadow: 0 20px 60px rgba(0, 255, 255, 0.2);
+        }
+
+        .glitch {
+            font-size: 4em;
+            text-align: center;
+            margin-bottom: 20px;
+            color: #00ffff;
+            text-shadow: 0 0 20px rgba(0, 255, 255, 0.8);
+            animation: glitch 1s infinite;
+        }
+
+        @keyframes glitch {
+            0%, 100% { transform: translate(0); }
+            20% { transform: translate(-2px, 2px); }
+            40% { transform: translate(-2px, -2px); }
+            60% { transform: translate(2px, 2px); }
+            80% { transform: translate(2px, -2px); }
+        }
+
+        .subtitle {
+            text-align: center;
+            font-size: 1.5em;
+            color: #ff00ff;
+            margin-bottom: 40px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .info-card {
+            background: linear-gradient(145deg, #2a2a3e, #1f1f2e);
+            padding: 30px;
+            border-radius: 15px;
+            border: 2px solid #333;
+            transition: all 0.3s ease;
+        }
+
+        .info-card:hover {
+            transform: translateY(-5px);
+            border-color: #00ffff;
+            box-shadow: 0 10px 30px rgba(0, 255, 255, 0.4);
+        }
+
+        .info-card h2 {
+            color: #00ffff;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+
+        .info-card p {
+            line-height: 1.8;
+            color: #ccc;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-tag {
+            background: linear-gradient(145deg, #ff00ff, #cc00cc);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .key {
+                min-width: 35px;
+                height: 35px;
+                padding: 10px;
+                font-size: 10px;
+            }
+
+            .key.spacebar {
+                min-width: 200px;
+            }
+
+            .glitch {
+                font-size: 2.5em;
+            }
+
+            .portfolio-content {
+                padding: 30px 20px;
+            }
+
+            .keyboard {
+                padding: 15px;
+            }
+        }
+    </style>
+
+    <script>
+        // Flying programming languages animation
+        const codeBg = document.getElementById('codeBg');
+        const languages = ['HTML', 'CSS', 'JavaScript', 'Python', 'Java', 'C++', 'PHP', 'SQL', 'React', 'Node.js', 'MongoDB', 'Git', 'Vue.js', 'Angular', 'Ruby', 'Go', 'Swift', 'Kotlin', 'TypeScript', 'R'];
+        
+        function createFlyingCode() {
+            const code = document.createElement('div');
+            code.textContent = languages[Math.floor(Math.random() * languages.length)];
+            code.style.position = 'absolute';
+            code.style.color = `hsl(${Math.random() * 360}, 100%, 70%)`;
+            code.style.fontSize = `${Math.random() * 30 + 15}px`;
+            code.style.fontWeight = 'bold';
+            code.style.left = `${Math.random() * 100}%`;
+            code.style.top = `${Math.random() * 100}%`;
+            code.style.opacity = '0.7';
+            code.style.animation = `float ${Math.random() * 10 + 10}s linear infinite`;
+            code.style.textShadow = `0 0 10px currentColor`;
+            codeBg.appendChild(code);
+
+            setTimeout(() => code.remove(), 20000);
+        }
+
+        // Create flying code elements
+        setInterval(createFlyingCode, 300);
+        for (let i = 0; i < 30; i++) {
+            setTimeout(createFlyingCode, i * 200);
+        }
+
+        // Add CSS animation
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes float {
+                0% {
+                    transform: translate(0, 0) rotate(0deg);
+                }
+                25% {
+                    transform: translate(100px, -100px) rotate(90deg);
+                }
+                50% {
+                    transform: translate(200px, 50px) rotate(180deg);
+                }
+                75% {
+                    transform: translate(-50px, 100px) rotate(270deg);
+                }
+                100% {
+                    transform: translate(0, 0) rotate(360deg);
+                }
+            }
+        `;
+        document.head.appendChild(style);
+
+        // Keyboard key press effect
+        document.querySelectorAll('.key').forEach(key => {
+            key.addEventListener('click', function() {
+                this.style.transform = 'translateY(2px)';
+                setTimeout(() => {
+                    this.style.transform = '';
+                }, 100);
+            });
+        });
+    </script>
+</body>
+</html>
